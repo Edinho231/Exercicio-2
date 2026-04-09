@@ -1,0 +1,90 @@
+body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    
+}
+
+.card {
+    background-color: #161b22;
+    border-radius: 10px;
+    padding: 20px;
+    margin: 0 auto;
+    width: 320px;
+}
+
+h1 {
+    color: #c084fc;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #c084fc;
+    font-size: 16px;
+    margin: 16px 0 10px;
+}
+
+img {
+    width: 180px;
+}
+
+.tipo {
+    font-size: 12px;
+    color: #a78bfa;
+    margin-bottom: 6px;
+}
+
+.classe {
+   
+    background-color: #3b1f6b;
+    color: #c084fc;
+    font-size: 12px;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin: 10px 0 16px;
+}
+
+/* barras de status */
+.status {
+    
+    
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.status span:first-child {
+    width: 70px;
+    color: #8b949e;
+}
+
+.status span:last-child {
+    width: 30px;
+    color: #c9d1d9;
+}
+
+.barra {
+    flex: 1;
+    background-color: #21262d;
+    border-radius: 6px;
+    height: 10px;
+    
+}
+
+.preenchimento {
+    height: 100%;
+    border-radius: 6px;
+}
+.preenchimento.hp {
+    background-color: #f87171;
+}
+.preenchimento.atk {
+    background-color: #fbbf24;
+}
+.preenchimento.def {
+    background-color: #60a5fa;
+}
+.preenchimento.vel {
+    background-color: #facc15;
+}
+
